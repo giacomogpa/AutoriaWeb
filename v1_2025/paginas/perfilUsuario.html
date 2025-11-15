@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Perfil do Usuário - ValorizART</title>
+
+    
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      @font-face {
+        font-family: "Akira";
+        src: url("Akira Expanded Demo.otf") format("opentype");
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: radial-gradient(circle, #131212 30%, #0a0a0a 100%);
+        cursor: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="48" viewBox="0 0 24 24"><path fill="%23FFF" stroke="%23000" stroke-width="1.5" d="M5.5 3.21V20.8c0 .45.54.67.85.35l4.86-4.86a.5.5 0 0 1 .35-.15h6.87a.5.5 0 0 0 .35-.85L6.35 2.85a.5.5 0 0 0-.85.35Z"></path></svg>'),
+          auto;
+        color: white;
+        min-height: 100vh;
+        padding: 2.5rem 1.5rem;
+      }
+
+      .navbar {
+        color: #b0aaaa;
+        background-color: rgba(15, 8, 25, 0.7) !important;
+        padding: 18px 35px !important;
+        border-radius: 10px;
+      }
+
+      .nav-esq .logo {
+        font-family: "Akira";
+        font-size: 1.5rem;
+        color: #fff;
+      }
+
+      .nav-esq a {
+        color: #ffffffcc;
+        text-decoration: none;
+        font-weight: 500;
+        transition: 0.3s;
+        margin-left: 20px;
+      }
+
+      .nav-esq a:hover {
+        color: white;
+      }
+
+      .nav-dir img {
+        width: 50px;
+        height: 50px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 2px solid #00000068;
+      }
+
+      
+      .perfil-topo {
+        display: flex;
+        align-items: center;
+        padding: 40px;
+      }
+
+      .perfil-img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-right: 50px;
+      }
+
+      
+      .nav-tabs .nav-link {
+        color: #b0aaaacc !important;
+        font-weight: 600;
+        border: none;
+      }
+
+      .nav-tabs .nav-link.active {
+        color: #fff !important;
+        border-bottom: 3px solid #602080 !important;
+        background-color: transparent !important;
+      }
+
+      
+      .galeria {
+        width: calc(100% - 40px);
+        margin: 20px auto;
+        column-width: 250px;
+        column-gap: 30px;
+      }
+
+      .galeria .post {
+        break-inside: avoid;
+        margin-bottom: 20px;
+        border-radius: 12px;
+        background-color: #1a1a2e;
+        cursor: pointer;
+      }
+
+      .galeria .post img {
+        width: 100%;
+        border-radius: 12px;
+        display: block;
+        transition: 0.3s;
+      }
+
+      .galeria .post img:hover {
+        transform: scale(1.03);
+      }
+
+      
+      @media (max-width: 768px) {
+        .perfil-topo {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .perfil-img {
+          margin-right: 0;
+          margin-bottom: 20px;
+        }
+
+        .nav-esq {
+          flex-direction: column;
+          gap: 10px;
+        }
+
+        .galeria {
+          column-width: 180px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    
+    <nav class="navbar d-flex justify-content-between align-items-center">
+      <div class="nav-esq d-flex align-items-center">
+        <span class="logo">ValorizART</span>
+        <a href="explorarLogado.html">Home</a>
+        <a href="criar.html">Criar</a>
+        <a href="valorizart.html">História</a>
+      </div>
+
+      <div class="nav-dir">
+        <a href="#"><img src="imagens/vertinho/vertinho/pfp2.jpg" alt="" /></a>
+      </div>
+    </nav>
+
+   
+    <section class="perfil-topo">
+      <img class="perfil-img" src="imagens/vertinho/vertinho/pfp2.jpg" alt="" />
+
+      <div class="perfil-info">
+        <h1>@ewertonarch</h1>
+        <p>
+          fotógrafo (amador) <br />
+          ig: @ewertonarch
+        </p>
+      </div>
+    </section>
+
+    
+    <ul class="nav nav-tabs abas-menu">
+      <li class="nav-item">
+        <a class="nav-link active" id="aba-publicacoes">Publicações</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" id="aba-reposts">Republicações</a>
+      </li>
+    </ul>
+
+   
+    <section class="galeria">
+      <div class="post">
+        <img src="imagens/esc_grega.jpg" />
+      </div>
+      <div class="post">
+        <img src="imagens/vertinho/vertinho/v1.jpg" />
+      </div>
+      <div class="post">
+        <img src="imagens/vertinho/vertinho/v2.jpg" />
+      </div>
+      <div class="post">
+        <img src="imagens/vertinho/vertinho/v3.jpg" />
+      </div>
+      <div class="post">
+        <img src="imagens/vertinho/vertinho/v4.jpg" />
+      </div>
+      <div class="post">
+        <img src="imagens/vertinho/vertinho/v5.jpg" />
+      </div>
+      <div class="post">
+        <img src="imagens/vertinho/vertinho/v6.jpg" />
+      </div>
+      <div class="post">
+        <img src="imagens/vertinho/vertinho/v7.jpg" />
+      </div>
+      <div class="post">
+        <img src="imagens/vertinho/vertinho/v8.jpg" />
+      </div>
+      <div class="post">
+        <img src="imagens/vertinho/vertinho/v9.jpg" />
+      </div>
+      <div class="post">
+        <img src="imagens/vertinho/vertinho/v10.jpg" />
+      </div>
+    </section>
+
+    <footer>
+      © 2025 ValorizART - A arte tem que ser valorizada. Todos os direitos
+      reservados.
+    </footer>
+
+    <script>
+     
+      const abas = document.querySelectorAll(".nav-link");
+      abas.forEach((aba) => {
+        aba.addEventListener("click", () => {
+          abas.forEach((item) => item.classList.remove("active"));
+          aba.classList.add("active");
+        });
+      });
+    </script>
+  </body>
+</html>

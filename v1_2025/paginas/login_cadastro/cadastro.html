@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ValorizART - Cadastro</title>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+  .titulo {
+    margin-bottom: 60px;
+    animation: fadeInBody 1s ease forwards;
+    }
+
+  .titulo h1{
+    font: normal normal 40px 'Akira', Arial;
+    text-align: center;
+    color: white;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.215);
+  }
+
+          
+  .cadastro-container {
+    background: linear-gradient(rgba(44, 22, 74, 0.700), rgba(44, 22, 74, 0.701));
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 0 30px #00000069;
+    width: 100%;   
+    max-width: 400px;
+    animation: slideUp 1s ease forwards;
+    opacity: 0;
+  }
+
+        
+  .cadastro-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #fff;
+   letter-spacing: 0.5px;
+  }
+        
+  .cadastro-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  background-color: #222;
+  color: #fff;
+  font-size: 16px;
+  }
+        
+  .cadastro-container button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #4e197d, #230068);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  }
+        
+  .cadastro-container button:hover {
+  background: linear-gradient(90deg, #230068, #4e197d);
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+  }
+        
+  .cadastro-container p {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #aaa;
+  }
+        
+  .cadastro-container a {
+  color: #8e2de2;
+  text-decoration: none;
+  }
+        
+  .cadastro-container a:hover {
+  text-decoration: underline;
+  }
+  </style>
+</head>
+<body>
+
+  <div class="titulo">
+    <h1>ValorizART</h1>
+  </div>
+
+  <div class="cadastro-container">
+    <h2>Seja bem-vindo(a)!<br>Faça seu cadastro aqui:</h2>
+    <form id="cadastroForm">
+      <input type="text" name="nome" placeholder="Seu nome completo" required />
+      <input type="email" name="email" placeholder="Seu e-mail" required />
+      <input type="password" name="senha" placeholder="Crie uma senha" required />
+      <input type="password" name="confirmarSenha" placeholder="Confirme a senha" required />
+      <button type="submit">Cadastrar</button>
+    </form>
+    <p>Já tem uma conta? <a href="login.html">Faça login</a></p>
+  </div>
+
+  <script>
+    document.getElementById('cadastroForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const formData = new FormData(e.target);
+      const data = Object.fromEntries(formData.entries());
+
+      if (data.senha !== data.confirmarSenha) {
+        alert("As senhas não coincidem!");
+        return;
+      }
+
+      const res = await fetch('/cadastro', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      });
+
+      const result = await res.json();
+      alert(result.message);
+    });
+  </script>
+
+</body>
+</html>

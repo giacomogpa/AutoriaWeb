@@ -1,0 +1,44 @@
+@charset 'UTF-8';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.727)), url(imagens/esc_grega.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    animation: fadeInBody 1.2s ease forwards;
+}
+
+@font-face {
+    font-family: 'Akira';
+    src: url(fontes/Akira\ Expanded\ Demo.otf) format(opentype);
+    font-weight: normal;
+    font-style: normal;
+}
+
+@keyframes fadeInBody {
+from { opacity: 0; transform: translateY(20px); }
+to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+    0% {
+    transform: translateY(40px);
+    opacity: 0;
+}
+100% {
+    transform: translateY(0);
+    opacity: 1;
+}
+}

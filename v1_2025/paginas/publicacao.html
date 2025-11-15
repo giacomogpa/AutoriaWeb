@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Publicação | ValorizART</title>
+
+    
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      @import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css");
+
+      @font-face {
+        font-family: "Akira";
+        src: url("Akira Expanded Demo.otf") format("opentype");
+      }
+
+      body {
+        margin: 0;
+        padding: 2.5rem 1.5rem;
+        background: radial-gradient(circle, #131212 30%, #0a0a0a 100%);
+        color: white;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      
+      .navbar {
+        color: #b0aaaa;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 18px 35px;
+        background-color: rgba(15, 8, 25, 0.7);
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.329);
+      }
+
+      .nav-esq {
+        display: flex;
+        align-items: center;
+        gap: 25px;
+      }
+
+      .nav-esq .logo {
+        font-family: "Akira";
+        font-size: 1.5rem;
+        color: #fff;
+      }
+
+      .nav-esq a {
+        color: #ffffffcc;
+        text-decoration: none;
+        font-weight: 500;
+      }
+
+      .nav-dir img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        border: 2px solid #00000068;
+        object-fit: cover;
+      }
+
+      
+      .post-imagem {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        max-width: 100%;
+        overflow: hidden;
+      }
+
+      .post-imagem img {
+        width: 100%;
+        height: auto;
+        max-height: 80vh;
+        object-fit: contain;
+        display: block;
+      }
+
+      
+      .container-post {
+        display: flex;
+        padding: 40px;
+        gap: 40px;
+      }
+
+      .post-info {
+        width: 400px;
+        background-color: rgba(62, 59, 65, 0.493);
+        border-radius: 12px;
+        padding: 20px;
+        position: sticky;
+        top: 30px;
+        height: fit-content;
+      }
+
+      .user-header {
+        display: flex;
+        gap: 15px;
+        align-items: center;
+        margin-bottom: 15px;
+      }
+
+      .user-header img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      .interacoes {
+        display: flex;
+        justify-content: space-around;
+        margin: 15px 0;
+      }
+
+      .interacoes button {
+        background: none;
+        border: none;
+        color: #ccc;
+        font-size: 1.2rem;
+        cursor: pointer;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        transition: 0.3s;
+      }
+
+      .interacoes button:hover {
+        color: #fff;
+        transform: scale(1.12);
+      }
+
+      .comentarios {
+        border-top: 1px solid #444;
+        padding-top: 15px;
+      }
+
+      .comentario {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 15px;
+      }
+
+      .comentario img {
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      footer {
+        display: flex;
+        justify-content: center;
+        padding: 10px;
+        color: #a59eb4;
+        font-size: 0.9rem;
+      }
+
+      
+      @media (max-width: 992px) {
+        .container-post {
+          flex-direction: column;
+          padding: 20px;
+        }
+
+        .post-info {
+          width: 100%;
+          position: static;
+        }
+
+        .post-imagem img {
+          max-height: 60vh;
+        }
+      }
+
+      @media (max-width: 600px) {
+        body {
+          padding: 1rem;
+        }
+
+        .navbar {
+          padding: 15px;
+        }
+
+        .nav-esq {
+          gap: 15px;
+        }
+
+        .post-imagem img {
+          max-height: 50vh;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    
+    <nav class="navbar">
+      <div class="nav-esq">
+        <div class="logo">ValorizART</div>
+        <a href="explorarLogado.html">Home</a>
+        <a href="criar.html">Criar</a>
+        <a href="valorizart.html">História</a>
+      </div>
+      <div class="nav-dir">
+        <img src="imagens/vertinho/vertinho/v10.jpg" alt="Usuário" />
+      </div>
+    </nav>
+
+    
+    <div class="container-post">
+      <div class="post-imagem">
+        <img src="imagens/esc_grega.jpg" alt="Publicação" />
+      </div>
+
+      <div class="post-info">
+        <div class="user-header">
+          <img src="imagens/gibinha/gibinha/pfpGab.jpeg" />
+          <div>
+            <strong>@gabrielgpa</strong>
+            <span style="color:#aaa; font-size:0.85rem;">Publicado em 22/07/2025</span>
+          </div>
+        </div>
+
+        <div class="interacoes">
+          <button><i class="fas fa-heart"></i><span style="font-size: 0.75rem;">13</span></button>
+          <button><i class="fas fa-comment"></i><span style="font-size: 0.75rem;">2</span></button>
+          <button><i class="fas fa-retweet"></i><span style="font-size: 0.75rem;">2</span></button>
+          <button><i class="fas fa-bookmark"></i><span style="font-size: 0.75rem;">1</span></button>
+        </div>
+
+        <div class="descricao">
+          Uma das minhas fotos preferidas feitas em luz natural. <br />
+          Me diga o que achou nos comentários!
+        </div>
+
+        <div class="comentarios">
+          <div class="comentario">
+            <img src="imagens/coelho.jpg" />
+            <div>
+              <strong>@firyx</strong>
+              <span>ficou lindo demais!!!</span>
+            </div>
+          </div>
+
+          <div class="comentario">
+            <img src="imagens/vertinho/vertinho/v10.jpg" />
+            <div>
+              <strong>@ewertonarch</strong>
+              <span>caramba, que lindo!</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2025 ValorizART — A arte tem que ser valorizada.
+    </footer>
+  </body>
+</html>

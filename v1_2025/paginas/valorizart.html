@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>História da Arte</title>
+    <style>
+      @font-face {
+        font-family: "Akira";
+        src: url(Akira\ Expanded\ Demo.otf) format("opentype");
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        scroll-behavior: smooth;
+        overflow-y: scroll;
+        scroll-snap-type: y mandatory;
+        font-family: "Segoe UI", sans-serif;
+        background: radial-gradient(circle, #201f1f 30%, #0a0a0a 100%);
+        color: white;
+        cursor: default;
+
+        scrollbar-width: none;
+      }
+
+      body::-webkit-scrollbar {
+        display: none;
+      }
+
+      .navbar {
+        position: fixed;
+        top: 2rem;
+        left: 50%;
+        transform: translateX(-50%);
+        width: calc(100% - 3rem); 
+        max-width: 1400px;
+        padding: 1.5rem 1rem;
+        background: rgba(15, 8, 25, 0.7);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+        border-radius: 0.3rem;
+        z-index: 10000;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .nav-esq a,
+      .nav-dir a {
+        margin: 10px;
+        text-decoration: none;
+        color: #dfdddd;
+        font-weight: 500;
+      }
+
+      .nav-esq .logo {
+        font-size: 1.5em;
+        font-family: "Akira";
+      }
+
+      .perfil-img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-right: 15px;
+        border: 2px solid #00000085;
+        transition: transform 0.3s ease;
+        cursor: pointer;
+      }
+
+      .nav-esq a:hover,
+      .nav-dir a:hover {
+        transform: scale(1.05);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        color: white;
+      }
+      .nav-esq .hist{
+        font-size: 105% ;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        color: white;
+        font-weight: bold;
+      }
+
+      header,
+      section {
+        scroll-snap-align: start;
+        min-height: 100vh;
+        padding: 100px 40px 40px;
+        margin-top: 60px; 
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+      }
+
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      header h1 {
+        font-size: 2.8rem;
+        margin-bottom: 10px;
+      }
+
+      header p {
+        font-size: 1.2rem;
+        color: #d6d1e0;
+        max-width: 800px;
+      }
+
+      .content-wrapper {
+        display: flex;
+        gap: 40px;
+        max-width: 1700px;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        flex-wrap: wrap;
+      }
+
+      .text,
+      .image {
+        flex: 1 1 45%;
+      }
+
+      .text {
+        background-color: rgba(44, 22, 74, 0.5);
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      }
+
+      h2 {
+        color: #c79fff;
+        font-size: 1.8rem;
+        margin-bottom: 15px;
+      }
+
+      p,
+      ul {
+        color: #d6d1e0;
+        font-size: 1rem;
+        line-height: 1.7;
+        text-align: justify;
+      }
+
+      img {
+        width: 100%;
+        max-height: 800px;
+        object-fit: cover;
+        border-radius: 12px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+      }
+
+      ul {
+        list-style-type: square;
+        padding-left: 20px;
+        column-count: 2;
+        column-gap: 40px;
+      }
+
+      section:nth-child(even) .content-wrapper {
+        flex-direction: row-reverse;
+      }
+
+      footer {
+        scroll-snap-align: start;
+        height: 60vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.9rem;
+        color: #a59eb4;
+        padding: 30px 15px;
+        text-align: center;
+      }
+
+      
+
+      @media (max-width: 768px) {
+        .content-wrapper {
+          flex-direction: column !important;
+        }
+        section,
+        header {
+          height: auto;
+          padding: 80px 20px;
+        }
+
+        
+        .content-wrapper:last-of-type .text,
+        .content-wrapper:last-of-type .image {
+          flex: 1 1 100%;
+          max-width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-esq">
+        <a href="#" class="logo">VALORIZART</a>
+        <a href="explorarLogado.html" class="exp">Explorar</a>
+        <a href="criar.html" class="criar">Criar</a>
+        <a href="valorizart.html" class="hist">História</a>
+      </div>
+      <div class="nav-dir">
+        <a href="perfilUsuario.html"
+          ><img
+            src="imagens/vertinho/vertinho/v10.jpg"
+            alt="Perfil do usuário"
+            class="perfil-img"
+        /></a>
+      </div>
+    </nav>
+
+    <header>
+      <h1>A ARTE E SUA HISTÓRIA</h1>
+      <p>
+        Explore, conheça e entenda um pouco sobre cada período da arte desde seu
+        primórdio até o mundo atual!
+      </p>
+    </header>
+
+    <section>
+      <div class="content-wrapper">
+        <div class="text">
+          <h2>Arte Pré-Histórica</h2>
+          <p>
+            Quando falamos de surgimento da arte, estamos falando de sua
+            expressão antes da escrita, ou seja, no período da Pré-História,
+            onde os homens utilizavam pigmentos naturais e pedras para criar
+            gravuras em paredes de cavernas, chamadas de pinturas rupestres, ou
+            esculturas feitas de minérais como pedras. Acredita-se que suas
+            intenções eram para rituais e registros diários.
+          </p>
+        </div>
+        <div class="image">
+          <img
+            src="https://static.escolakids.uol.com.br/2024/04/arte-rupestre-que-esta-em-um-sitio-arqueologico-no-piaui.jpg"
+            alt="Pintura rupestre no sitio arqueologico em Piauí"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="content-wrapper">
+        <div class="text">
+          <h2>Arte Antiga</h2>
+          <p>
+            A Arte Antiga ocorreu após a pré-história com o estabelicimento da
+            escrita em civilizações como a da Mesopotâmia, Egito e a Grécia. Por
+            se tratarem de civilizações distintas, sua forma de arte não
+            aconteceu da mesma forma, porém, seus propósitos eram semelhantes,
+            sendo exemplos deles a passagem de história, a demonstração de
+            status social e representação religiosa.
+          </p>
+        </div>
+        <div class="image">
+          <img
+            src="https://media.istockphoto.com/id/528618186/pt/foto/antiga-ru%C3%ADnas-de-templo-de-karnak-no-egipto.jpg?s=612x612&w=0&k=20&c=ub4QrErOEY03yR0mfSiAzLXPh1NJzfwZlj9a-hd_Ues="
+            alt="Templo egípcio de Karnak"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="content-wrapper">
+        <div class="text">
+          <h2>Arte Medieval</h2>
+          <p>
+            A arte medieval foi profundamente espiritual e simbólica, expressa
+            em vitrais, manuscritos iluminados e catedrais góticas. Representava
+            a fé cristã e o caminho para a salvação.
+          </p>
+        </div>
+        <div class="image">
+          <img
+            src="https://media.istockphoto.com/id/502531968/pt/foto/vitral-vector-chartres.jpg?s=612x612&w=0&k=20&c=2Zs11TtqO3mfqKn75UQyUvxlmn_n45bYPmP4yB63ycc="
+            alt="Vitrais da Catedral de Chartres"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="content-wrapper">
+        <div class="text">
+          <h2>Arte Renascentista</h2>
+          <p>
+            O Renascimento valorizou a razão, o corpo humano e a ciência.
+            Artistas como Michelangelo e Leonardo da Vinci exploraram a beleza e
+            a técnica como nunca antes. A arte renascentista marcou o nascimento
+            da modernidade visual.
+          </p>
+        </div>
+        <div class="image">
+          <img
+            src="https://arteref.com/wp-content/uploads/2017/07/Michelangelo-tour-1.jpg"
+            alt="Estátua de Davi por Michelangelo"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="content-wrapper">
+        <div class="text" id="final">
+          <h2>Movimentos Artísticos</h2>
+          <p>
+            Após o Renascimento, diversos movimentos artísticos emergiram
+            refletindo mudanças sociais, filosóficas e tecnológicas. Do drama e
+            contraste do Barroco até as abstrações contemporâneas, cada estilo
+            expressa uma visão única do mundo. Abaixo estão os principais
+            movimentos que marcaram a história da arte moderna e contemporânea:
+          </p>
+          <ul
+            style="
+              color: #d6d1e0;
+              line-height: 1.7;
+              list-style-type: square;
+              padding-left: 20px;
+            "
+          >
+            <li>Maneirismo (1527–1580)</li>
+            <li>Barroco (1600–1750)</li>
+            <li>Rococó (1699–1780)</li>
+            <li>Neoclassicismo (1750–1850)</li>
+            <li>Romantismo (1780–1850)</li>
+            <li>Realismo (1848–1900)</li>
+            <li>Impressionismo (1865–1885)</li>
+            <li>Arts and Crafts (1860–1910)</li>
+            <li>Pós-Impressionismo (1885–1910)</li>
+            <li>Art Nouveau (1890–1910)</li>
+            <li>Fauvismo (1900–1935)</li>
+            <li>Expressionismo (1905–1920)</li>
+            <li>Cubismo (1907–1914)</li>
+            <li>Futurismo (1909–1930)</li>
+            <li>Dadaísmo (1916–1924)</li>
+            <li>Surrealismo (1916–1950)</li>
+            <li>Art Decó (1920–1960)</li>
+            <li>Expressionismo Abstrato (1940–1950)</li>
+            <li>Op Art (1950–1960)</li>
+            <li>Pop Art (1950–1960)</li>
+            <li>Arte Povera (anos 1960)</li>
+            <li>Negativismo (anos 1960 – até os dias atuais)</li>
+            <li>Minimalismo (anos 1960 – até os dias atuais)</li>
+            <li>Arte Conceitual (anos 1960 – até os dias atuais)</li>
+            <li>Arte Contemporânea (1970 – até os dias atuais)</li>
+            <li>Surrealismo Pop (Arte Lowbrow) (1970 – até os dias atuais)</li>
+          </ul>
+        </div>
+        <div class="image">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Modern_art_gallery_interior.jpg/800px-Modern_art_gallery_interior.jpg"
+            alt="Galeria de arte moderna com várias obras"
+          />
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2025 ValorizART - A arte tem que ser valorizada. Todos os direitos reservados.
+    </footer>
+  </body>
+</html>
